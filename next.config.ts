@@ -29,12 +29,9 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_APP_URL: process.env.NEXT_PUBLIC_APP_URL,
   },
 
-  // Configuración de TypeScript y ESLint
+  // Configuración de TypeScript
   typescript: {
     ignoreBuildErrors: false, // Mantenemos los chequeos de TypeScript activos
-  },
-  eslint: {
-    ignoreDuringBuilds: false, // Mantenemos los chequeos de ESLint activos
   },
 };
 
